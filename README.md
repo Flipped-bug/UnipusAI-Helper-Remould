@@ -1,10 +1,10 @@
-# U_AI_Course
+# UnipusAI-Helper-Remould
 
 > 上游原项目：[YSJohnson/UnipusAI-Helper](https://github.com/YSJohnson/UnipusAI-Helper)（AGPLv3）。
 > 本仓库是在其 **v3.9.3** 基础上做的完整改造版，版本号 **4.0.0**。
 
 <p align="center">
-  <img src="images/1.png" alt="U_AI_Course 工作台" width="900" />
+  <img src="images/1.png" alt="UnipusAI-Helper-Remould 工作台" width="900" />
 </p>
 
 <p align="center">
@@ -145,8 +145,8 @@
 ## 使用方法
 
 ```powershell
-git clone https://github.com/<your-name>/U_AI_Course.git
-cd U_AI_Course
+git clone https://github.com/<your-name>/UnipusAI-Helper-Remould.git
+cd UnipusAI-Helper-Remould
 py -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 .venv\Scripts\python.exe UnipusAI_Helper.py
